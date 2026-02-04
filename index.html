@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Великі Мости - Офіційний сайт міста</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Навігація -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Velyki_mosty_prapor.png/60px-Velyki_mosty_prapor.png" alt="Прапор Великих Мостів" class="logo-flag">
+                <span>Великі Мости</span>
+            </a>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero">Головна</a></li>
+                <li><a href="#about">Про місто</a></li>
+                <li><a href="#history">Історія</a></li>
+                <li><a href="#archive">Архів</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#places">Місця</a></li>
+                <li><a href="#infrastructure">Інфраструктура</a></li>
+                <li><a href="#contact">Контакти</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Головний банер -->
+    <section class="hero" id="hero">
+        <div class="hero-slideshow">
+            <div class="slide active" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwtZ5M7-7IqprGOeQ8s0N7oAP4H_4PKmqJsA&s');"></div>
+            <div class="slide" style="background-image: url('https://zaxid.net/resources/photos/news/202306/1566336.jpg?20230710210012&fit=cover&w=1200&h=675&q=10');"></div>
+            <div class="slide" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A1%D0%B8%D0%BD%D0%B0%D0%B3%D0%BE%D0%B3%D0%B0_%D1%83_%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D1%85_%D0%9C%D0%BE%D1%81%D1%82%D0%B0%D1%85_37.jpg');"></div>
+            <div class="slide" style="background-image: url('https://rivnefish.com/s3/a0443-3982-post/featured_image/post_thumb-5fb730db26483b7e3cf37bd8791ada8c.jpg');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-title-container">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Velyki_mosty_prapor.png/150px-Velyki_mosty_prapor.png" alt="Прапор Великих Мостів" class="hero-flag animate-fade-up">
+                <h1 class="hero-title animate-fade-up">Великі Мости</h1>
+                <p class="hero-subtitle animate-fade-up">Місто з багатою історією та мальовничими краєвидами</p>
+            </div>
+            <div class="hero-buttons animate-fade-up">
+                <a href="#about" class="hero-btn btn-primary">Дізнатися більше</a>
+                <a href="#archive" class="hero-btn btn-secondary">Архівні фото</a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Про місто -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Про наше місто</h2>
+            <p class="section-subtitle animate-on-scroll">Великі Мости — місто районного значення в Україні, центр Великомостівської міської громади</p>
+            
+            <div class="about-grid">
+                <div class="about-text animate-on-scroll">
+                    <p><strong>Великі Мости</strong> — місто районного значення в Україні, адміністративний центр Великомостівської міської громади Львівської області.</p>
+                    
+                    <p>Розташоване на обох берегах річки Західний Буг за 58 км від обласного центру Львова, місто поєднує в собі багатовікову історію та сучасний розвиток.</p>
+                    
+                    <div class="highlight-box">
+                        <h4><i class="fas fa-history"></i> Історична спадщина</h4>
+                        <p>Перша письмова згадка про поселення датується 1472 роком. Протягом століть Великі Мости були важливим торговельним центром на перетині шляхів, що залишило слід у його архітектурі та культурі.</p>
+                    </div>
+                    
+                    <div class="highlight-box">
+                        <h4><i class="fas fa-archway"></i> Архітектурні пам'ятки</h4>
+                        <p>Місто зберігає унікальні пам'ятки архітектури: історичну синагогу XIX століття, Церкву Святого Миколая, а також традиційну забудову, що формує автентичну атмосферу українського містечка.</p>
+                    </div>
+                    
+                    <div class="highlight-box">
+                        <h4><i class="fas fa-tree"></i> Природні багатства</h4>
+                        <p>Річка Західний Буг, що протікає через місто, створює мальовничі краєвиди та сприяє розвитку рекреаційної інфраструктури. Навколишні ліси та поля роблять місто привабливим для любителів природи.</p>
+                    </div>
+                    
+                    <div class="highlight-box">
+                        <h4><i class="fas fa-city"></i> Сучасне життя</h4>
+                        <p>Сьогодні Великі Мости — це сучасне місто з розвиненою інфраструктурою: освітніми закладами, медичними установами, торговельними центрами та комунікаціями. Місто активно розвивається, зберігаючи при цьому свою історичну ідентичність.</p>
+                    </div>
+                    
+                    <p>Великі Мости пропонують унікальне поєднання історичної спадщини, природної краси та сучасних зручностей, залишаючись важливим культурним та економічним центром регіону.</p>
+                    
+                    <a href="#history" class="content-btn">Детальніше про історію →</a>
+                </div>
+                
+                <div class="about-images animate-on-scroll">
+                    <div class="image-main">
+                        <img src="https://photos.wikimapia.org/p/00/06/51/19/50_full.jpg" alt="Великомостівський ліцей" class="zoom-on-hover">
+                        <div class="image-caption">Великомостівський ліцей</div>
+                    </div>
+                    <div class="image-grid">
+                        <div class="image-item">
+                            <img src="https://www.rkc.lviv.ua/photos/photos_t/f/max-20151125160122886.jpg" alt="Церква Святого Миколая" class="zoom-on-hover">
+                        </div>
+                        <div class="image-item">
+                            <img src="https://zaxid.net/resources/photos/news/500_DIR/202112/1533267_2139545.jpg?202112301647" alt="Синагога у Великих Мостах" class="zoom-on-hover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Історія -->
+    <section class="section history" id="history">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title animate-on-scroll">Історична довідка</h2>
+                <p class="section-subtitle animate-on-scroll">Багатовікова історія міста Великі Мости</p>
+            </div>
+            
+            <div class="history-content">
+                <div class="history-text animate-on-scroll">
+                    <div class="history-intro">
+                        <h3>Від заснування до сьогодення</h3>
+                        <p>Великі Мости мають багату історію, яка бере початок у XV столітті. Місто розвивалося як торговельний центр на перехресті шляхів, що сприяло його економічному та культурному розвитку.</p>
+                    </div>
+                    
+                    <div class="history-period">
+                        <h4><i class="fas fa-landmark"></i> Середньовіччя та Ранній період</h4>
+                        <p><strong>1472 рік</strong> — перша письмова згадка про поселення. Містечко розташовувалося на важливому торговельному шляху, що сприяло його розвитку.</p>
+                        <p><strong>1549 рік</strong> — отримання магдебурзького права, що дало поштовх до економічного зростання та самоврядування.</p>
+                    </div>
+                    
+                    <div class="history-period">
+                        <h4><i class="fas fa-church"></i> Релігійне життя</h4>
+                        <p>У місті історично співіснували різні конфесії. Збереглися пам'ятки сакральної архітектури, включаючи костели, церкви та синагогу.</p>
+                        <p>Великі Мости були важливим центром юдаїзму в регіоні, що відбилося в архітектурі та культурній спадщині міста.</p>
+                    </div>
+                    
+                    <a href="#archive" class="content-btn">Переглянути архівні фото →</a>
+                </div>
+                
+                <div class="history-timeline animate-on-scroll">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-year">1472</div>
+                            <div class="timeline-content">
+                                <h4>Перша згадка</h4>
+                                <p>Перша документальна згадка про поселення Великі Мости</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1549</div>
+                            <div class="timeline-content">
+                                <h4>Магдебурзьке право</h4>
+                                <p>Місто отримало магдебурзьке право та власний герб</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1772</div>
+                            <div class="timeline-content">
+                                <h4>У складі Австрії</h4>
+                                <p>Після поділів Речі Посполитої увійшло до Австрійської імперії</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1918</div>
+                            <div class="timeline-content">
+                                <h4>У складі ЗУНР</h4>
+                                <p>Місто увійшло до складу Західноукраїнської Народної Республіки</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1940</div>
+                            <div class="timeline-content">
+                                <h4>Статус міста</h4>
+                                <p>Отримало статус міста районного підпорядкування</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1991</div>
+                            <div class="timeline-content">
+                                <h4>Незалежність України</h4>
+                                <p>Великі Мости у складі незалежної України</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Архівні фотографії -->
+    <section class="section archive" id="archive">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Архівні фотографії</h2>
+            <p class="section-subtitle animate-on-scroll">Унікальні знімки Великих Мостів з кінця XIX - початку XX століть</p>
+            
+            <div class="archive-tabs animate-on-scroll">
+                <button class="archive-tab active" data-period="1910">1910-ті роки</button>
+                <button class="archive-tab" data-period="1920">1920-1930-ті</button>
+                <button class="archive-tab" data-period="old">Кінець XIX ст.</button>
+                <button class="archive-tab" data-period="people">Мешканці та побут</button>
+            </div>
+            
+            <!-- 1910-ті роки -->
+            <div class="archive-period active" id="period-1910">
+                <div class="archive-grid">
+                    <div class="archive-item vintage-effect">
+                        <img src="https://scontent-iev1-1.xx.fbcdn.net/v/t1.6435-9/53293103_2232549047009896_2917010047911329792_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_ohc=CPdBAbwl62EQ7kNvwGjB_sG&_nc_oc=Adk7ldzUWShb-btkL__HBXcd1rBO-jmN1N37901KH57oziTl85yNrC-HDeyCMRsnDY0&_nc_zt=23&_nc_ht=scontent-iev1-1.xx&_nc_gid=rXcoAUN4jjCmX91YRLRl0A&oh=00_Afumcfda3_KbLwn8V5KUSdZb-FwcJOQ4nGktTHSBCltzog&oe=69AAD7F4" alt="Великі Мости 1910-х - синагога" class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Синагога (1910-ті)</h4>
+                            <p>Головна юдейська святиня міста на початку XX століття</p>
+                        </div>
+                        <div class="archive-year">~1910</div>
+                    </div>
+                    
+                    <div class="archive-item vintage-effect">
+                        <img src="https://i0.wp.com/photo-lviv.in.ua/wp-content/uploads/2019/03/4..jpg" alt="Великі Мости 1910-х - центральна вулиця" class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Центральна вулиця (1910-ті)</h4>
+                            <p>Головна транспортна артерія міста з характерною забудовою</p>
+                        </div>
+                        <div class="archive-year">~1912</div>
+                    </div>
+                    
+                    <div class="archive-item vintage-effect">
+                        <img src="https://castles.com.ua/fileadmin/_processed_/csm_1900wm_1482f02430.png" alt="Великі Мости 1910-х - площа" class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Торговельна площа (1910-ті)</h4>
+                            <p>Місце торгівлі та соціальних взаємодій мешканців</p>
+                        </div>
+                        <div class="archive-year">~1913</div>
+                    </div>
+                    
+                    <div class="archive-item vintage-effect">
+                        <img src="https://i0.wp.com/photo-lviv.in.ua/wp-content/uploads/2019/03/6..jpg?resize=696%2C933" alt="Великі Мости 1910-х - міст" class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Міст через Західний Буг (1910-ті)</h4>
+                            <p>Дерев'яний міст, що дав назву місту</p>
+                        </div>
+                        <div class="archive-year">~1914</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 1920-1930-ті -->
+            <div class="archive-period" id="period-1920">
+                <div class="archive-grid">
+                    <div class="archive-item vintage-effect">
+                        <img src="https://i0.wp.com/photo-lviv.in.ua/wp-content/uploads/2019/03/10..jpg?fit=768%2C591&ssl=1" alt="Ринкова площа 1920-х" class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Ринкова площа (1920-ті)</h4>
+                            <p>Торгівля на центральній площі міста</p>
+                        </div>
+                        <div class="archive-year">~1925</div>
+                    </div>
+                    
+                    <div class="archive-item vintage-effect">
+                        <img src="https://rkc.in.ua/k/lv/lvso/lvsovmud00740543.jpg" alt="Церква 1930-х" class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Церква Св. Миколая (1930-ті)</h4>
+                            <p>Православна церква в міжвоєнний період</p>
+                        </div>
+                        <div class="archive-year">~1935</div>
+                    </div>
+                    
+                    <div class="archive-item vintage-effect">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Velyki_Mosty_synagogue.jpg/800px-Velyki_Mosty_synagogue.jpg" alt="Синагога 1930-х" class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Синагога (1930-ті)</h4>
+                            <p>Юдейська громада перед Другою світовою війною</p>
+                        </div>
+                        <div class="archive-year">~1938</div>
+                    </div>
+                    
+                    <div class="archive-item vintage-effect">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpUhl6T2HvTBkarCY3n1gwnejjmds0JGvIEw&s" alt="Вулиця 1920-х" class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Головна вулиця (1920-ті)</h4>
+                            <p>Транспорт та пішоходи в міжвоєнний період</p>
+                        </div>
+                        <div class="archive-year">~1928</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Кінець XIX ст. -->
+            <div class="archive-period" id="period-old">
+                <div class="archive-grid">
+                    <div class="archive-item vintage-effect">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Velyki_Mosty_Ukraine.jpg/800px-Velyki_Mosty_Ukraine.jpg" alt="Панорама кінця XIX ст." class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Панорама міста (кінець XIX ст.)</h4>
+                            <p>Загальний вигляд Великих Мостів з висоти</p>
+                        </div>
+                        <div class="archive-year">~1890</div>
+                    </div>
+                    
+                    <div class="archive-item vintage-effect">
+                        <img src="https://castles.com.ua/fileadmin/_processed_/csm_velykimosty_b9da552d68.png" alt="Стара вулиця" class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Стара забудова (кінець XIX ст.)</h4>
+                            <p>Традиційна дерев'яна архітектура міста</p>
+                        </div>
+                        <div class="archive-year">~1895</div>
+                    </div>
+                    
+                    <div class="archive-item vintage-effect">
+                        <img src="https://cbcpilgrim.ekarpaty.com/wp-content/uploads/2022/05/mg_5797-velyki_mosty-scaled.jpg" alt="Інтер'єр синагоги" class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Інтер'єр синагоги (кінець XIX ст.)</h4>
+                            <p>Внутрішнє оздоблення юдейської святині</p>
+                        </div>
+                        <div class="archive-year">~1898</div>
+                    </div>
+                    
+                    <div class="archive-item vintage-effect">
+                        <img src="https://www.rkc.lviv.ua/photos/photos_t/f/max-20151125160117745.jpg" alt="Інтер'єр церкви" class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Інтер'єр церкви (кінець XIX ст.)</h4>
+                            <p>Іконостас та внутрішнє убранство храму</p>
+                        </div>
+                        <div class="archive-year">~1890</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Мешканці та побут -->
+            <div class="archive-period" id="period-people">
+                <div class="archive-grid">
+                    <div class="archive-item vintage-effect">
+                        <img src="https://scontent-iev1-1.xx.fbcdn.net/v/t1.6435-9/53293103_2232549047009896_2917010047911329792_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BfiE3GFnJ5wQ7kNvwEyiyIx&_nc_oc=Adnhd04Fv1Mak4h-12gtwbMoPkO9eKPt-DzA6-2KKjdkvb2r3UCB9VFgP_jQCrQ_4lY&_nc_zt=23&_nc_ht=scontent-iev1-1.xx&_nc_gid=obpalkXMAcS40F94fAY7xg&oh=00_AfuFnNsotNWfzwcQyuAkjnNAh5c3BdDhe8m9z8NoMEuqCQ&oe=69A98674" alt="Мешканці міста" class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Мешканці Великих Мостів</h4>
+                            <p>Представники різних національностей та конфесій</p>
+                        </div>
+                        <div class="archive-year">~1910</div>
+                    </div>
+                    
+                    <div class="archive-item vintage-effect">
+                        <img src="https://zaxid.net/resources/photos/news/202112/1533267.jpg?20240905234801&fit=cover&w=1200&h=675&q=10" alt="Торгівля на ринку" class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Торгівля на ринку</h4>
+                            <p>Щоденний ринок та місцева торгівля</p>
+                        </div>
+                        <div class="archive-year">~1915</div>
+                    </div>
+                    
+                    <div class="archive-item vintage-effect">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Velyki_mosty_prapor.png/400px-Velyki_mosty_prapor.png" alt="Герб міста" class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Історичний герб</h4>
+                            <p>Герб міста з XVI століття</p>
+                        </div>
+                        <div class="archive-year">1549</div>
+                    </div>
+                    
+                    <div class="archive-item vintage-effect">
+                        <img src="https://www.rkc.lviv.ua/photos/photos_t/f/max-20151125160122886.jpg" alt="Церковна громада" class="zoom-on-hover">
+                        <div class="archive-overlay">
+                            <h4>Церковна громада</h4>
+                            <p>Парафіяни та духовенство міста</p>
+                        </div>
+                        <div class="archive-year">~1900</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="archive-description animate-on-scroll">
+                <h3><i class="fas fa-info-circle"></i> Історичний контекст</h3>
+                <p>Архівні фотографії Великих Мостів охоплюють період з кінця XIX до середини XX століття. Це був час значних змін: перехід від Австро-Угорської імперії до польського періоду, а потім радянської влади. На фотографіях зафіксовано автентичну архітектуру, побут мешканців та соціальне життя міста.</p>
+                
+                <div class="archive-facts">
+                    <div class="fact">
+                        <i class="fas fa-camera-retro"></i>
+                        <div>
+                            <h4>Технологія зйомки</h4>
+                            <p>Більшість фотографій зроблено на скляних негативах з використанням дерев'яних фотокамер</p>
+                        </div>
+                    </div>
+                    <div class="fact">
+                        <i class="fas fa-archive"></i>
+                        <div>
+                            <h4>Джерела архіву</h4>
+                            <p>Фото зібрані з державних архівів, приватних колекцій та сімейних альбомів мешканців</p>
+                        </div>
+                    </div>
+                    <div class="fact">
+                        <i class="fas fa-history"></i>
+                        <div>
+                            <h4>Історична цінність</h4>
+                            <p>Багато будівель, зображених на фото, не збереглися до наших днів</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="archive-note">
+                    <i class="fas fa-exclamation-circle"></i>
+                    <p>Якщо у вас є архівні фотографії Великих Мостів, будь ласка, зв'яжіться з нами для поповнення колекції.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Сучасна фотогалерея</h2>
+            <p class="section-subtitle animate-on-scroll">Великі Мости сьогодні: сучасні види та пам'ятки</p>
+            
+            <div class="gallery-filters animate-on-scroll">
+                <button class="filter-btn active" data-filter="all">Всі</button>
+                <button class="filter-btn" data-filter="architecture">Архітектура</button>
+                <button class="filter-btn" data-filter="nature">Природа</button>
+                <button class="filter-btn" data-filter="modern">Сучасні</button>
+                <button class="filter-btn" data-filter="landmarks">Пам'ятки</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- Архітектура -->
+                <div class="gallery-item animate-on-scroll architecture landmarks">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A1%D0%B8%D0%BD%D0%B0%D0%B3%D0%BE%D0%B3%D0%B0_%D1%83_%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D1%85_%D0%9C%D0%BE%D1%81%D1%82%D0%B0%D1%85_37.jpg" alt="Синагога" class="zoom-on-hover">
+                    <div class="gallery-overlay">
+                        <h3>Історична синагога</h3>
+                        <p>Пам'ятка архітектури XIX століття</p>
+                    </div>
+                </div>
+                
+                <!-- Ліцей -->
+                <div class="gallery-item animate-on-scroll architecture modern">
+                    <img src="https://photos.wikimapia.org/p/00/06/51/19/50_full.jpg" alt="Великомостівський ліцей" class="zoom-on-hover">
+                    <div class="gallery-overlay">
+                        <h3>Великомостівський ліцей</h3>
+                        <p>Сучасний навчальний заклад</p>
+                    </div>
+                </div>
+                
+                <!-- Церква -->
+                <div class="gallery-item animate-on-scroll architecture landmarks">
+                    <img src="https://www.rkc.lviv.ua/photos/photos_t/f/max-20151125160122886.jpg" alt="Церква Святого Миколая" class="zoom-on-hover">
+                    <div class="gallery-overlay">
+                        <h3>Церква Святого Миколая</h3>
+                        <p>Православна церква у Великих Мостах</p>
+                    </div>
+                </div>
+                
+                <!-- Природа -->
+                <div class="gallery-item animate-on-scroll nature">
+                    <img src="https://rivnefish.com/s3/a0443-3982-post/featured_image/post_thumb-5fb730db26483b7e3cf37bd8791ada8c.jpg" alt="Річка Західний Буг" class="zoom-on-hover">
+                    <div class="gallery-overlay">
+                        <h3>Річка Західний Буг</h3>
+                        <p>Мальовничі береги та водоспади</p>
+                    </div>
+                </div>
+                
+                <!-- Міст -->
+                <div class="gallery-item animate-on-scroll modern landmarks">
+                    <img src="https://zaxid.net/resources/photos/news/202306/1566336.jpg?20230710210012&fit=cover&w=1200&h=675&q=10" alt="Міст через Західний Буг" class="zoom-on-hover">
+                    <div class="gallery-overlay">
+                        <h3>Міст через Західний Буг</h3>
+                        <p>Головний символ міста</p>
+                    </div>
+                </div>
+                
+                <!-- Синагога інтер'єр -->
+                <div class="gallery-item animate-on-scroll architecture">
+                    <img src="https://cbcpilgrim.ekarpaty.com/wp-content/uploads/2022/05/mg_5797-velyki_mosty-scaled.jpg" alt="Інтер'єр синагоги" class="zoom-on-hover">
+                    <div class="gallery-overlay">
+                        <h3>Інтер'єр синагоги</h3>
+                        <p>Унікальне внутрішнє оздоблення</p>
+                    </div>
+                </div>
+                
+                <!-- Церква інтер'єр -->
+                <div class="gallery-item animate-on-scroll architecture">
+                    <img src="https://www.rkc.lviv.ua/photos/photos_t/f/max-20151125160117745.jpg" alt="Інтер'єр церкви" class="zoom-on-hover">
+                    <div class="gallery-overlay">
+                        <h3>Інтер'єр церкви</h3>
+                        <p>Внутрішнє убранство храму</p>
+                    </div>
+                </div>
+                
+                <!-- Синагога з іншого ракурсу -->
+                <div class="gallery-item animate-on-scroll architecture landmarks">
+                    <img src="https://zaxid.net/resources/photos/news/500_DIR/202112/1533267_2139545.jpg?202112301647" alt="Синагога фасад" class="zoom-on-hover">
+                    <div class="gallery-overlay">
+                        <h3>Синагога (фасад)</h3>
+                        <p>Архітектурний ансамбль</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-action animate-on-scroll">
+                <a href="#places" class="content-btn btn-large">Переглянути всі місця →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цікаві місця -->
+    <section class="section places" id="places">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Знакові місця</h2>
+            <p class="section-subtitle animate-on-scroll">Архітектурні та історичні пам'ятки Великих Мостів</p>
+            
+            <div class="places-grid">
+                <div class="place-card animate-on-scroll">
+                    <div class="place-image">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A1%D0%B8%D0%BD%D0%B0%D0%B3%D0%BE%D0%B3%D0%B0_%D1%83_%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D1%85_%D0%9C%D0%BE%D1%81%D1%82%D0%B0%D1%85_37.jpg" alt="Синагога" class="zoom-on-hover">
+                        <div class="place-label">Історична пам'ятка</div>
+                    </div>
+                    <div class="place-content">
+                        <h3>Великомостівська синагога</h3>
+                        <p>Пам'ятка архітектури XIX століття, одна з небагатьох збережених синагог у регіоні. Будівля характеризується унікальними архітектурними рішеннями та багатою історією.</p>
+                        <div class="place-features">
+                            <span><i class="fas fa-calendar"></i> XIX століття</span>
+                            <span><i class="fas fa-archway"></i> Неоготика</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Центр міста</span>
+                        </div>
+                        <a href="#gallery" class="place-btn">Переглянути фото</a>
+                    </div>
+                </div>
+                
+                <div class="place-card animate-on-scroll">
+                    <div class="place-image">
+                        <img src="https://zaxid.net/resources/photos/news/202306/1566336.jpg?20230710210012&fit=cover&w=1200&h=675&q=10" alt="Міст через Буг" class="zoom-on-hover">
+                        <div class="place-label">Символ міста</div>
+                    </div>
+                    <div class="place-content">
+                        <h3>Міст через Західний Буг</h3>
+                        <p>Історичний міст, що дає назву місту. Сучасна конструкція забезпечує зв'язок між берегами та є важливою транспортною артерією з мальовничими краєвидами.</p>
+                        <div class="place-features">
+                            <span><i class="fas fa-water"></i> Річка Буг</span>
+                            <span><i class="fas fa-road"></i> Транспортна артерія</span>
+                            <span><i class="fas fa-camera"></i> Фотолокація</span>
+                        </div>
+                        <a href="#gallery" class="place-btn">Переглянути фото</a>
+                    </div>
+                </div>
+                
+                <div class="place-card animate-on-scroll">
+                    <div class="place-image">
+                        <img src="https://www.rkc.lviv.ua/photos/photos_t/f/max-20151125160122886.jpg" alt="Церква" class="zoom-on-hover">
+                        <div class="place-label">Сакральна архітектура</div>
+                    </div>
+                    <div class="place-content">
+                        <h3>Церква Святого Миколая</h3>
+                        <p>Православна церква, пам'ятка архітектури національного значення. Характеризується традиційними українськими архітектурними формами та багатим іконостасом.</p>
+                        <div class="place-features">
+                            <span><i class="fas fa-pray"></i> Діюча церква</span>
+                            <span><i class="fas fa-landmark"></i> Пам'ятка архітектури</span>
+                            <span><i class="fas fa-history"></i> XVIII століття</span>
+                        </div>
+                        <a href="#gallery" class="place-btn">Переглянути фото</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Інфраструктура -->
+    <section class="section infrastructure" id="infrastructure">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Інфраструктура міста</h2>
+            <p class="section-subtitle animate-on-scroll">Освіта, торгівля та комунальні послуги</p>
+            
+            <div class="infrastructure-grid">
+                <div class="infra-card animate-on-scroll">
+                    <div class="infra-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h3>Освіта</h3>
+                    <p>Великі Мости мають розвинену освітню систему:</p>
+                    <ul class="infra-list">
+                        <li>Середня загальноосвітня школа</li>
+                        <li>Дошкільні навчальні заклади</li>
+                        <li>Позашкільні освітні центри</li>
+                        <li>Великомостівський ліцей</li>
+                    </ul>
+                </div>
+                
+                <div class="infra-card animate-on-scroll">
+                    <div class="infra-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3>Торгівля</h3>
+                    <p>Розвинена торгова інфраструктура:</p>
+                    <ul class="infra-list">
+                        <li>Супермаркети та магазини</li>
+                        <li>Ринок та торгові центри</li>
+                        <li>Кафе та ресторани</li>
+                        <li>Аптеки та медичні центри</li>
+                    </ul>
+                </div>
+                
+                <div class="infra-card animate-on-scroll">
+                    <div class="infra-icon">
+                        <i class="fas fa-clinic-medical"></i>
+                    </div>
+                    <h3>Медицина</h3>
+                    <p>Медичне обслуговування мешканців:</p>
+                    <ul class="infra-list">
+                        <li>Лікарня та поліклініка</li>
+                        <li>Аптеки та медичні центри</li>
+                        <li>Стоматологічні послуги</li>
+                        <li>Швидка медична допомога</li>
+                    </ul>
+                </div>
+                
+                <div class="infra-card animate-on-scroll">
+                    <div class="infra-icon">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <h3>Транспорт</h3>
+                    <p>Транспортна доступність:</p>
+                    <ul class="infra-list">
+                        <li>Автобусне сполучення</li>
+                        <li>Таксі та маршрутки</li>
+                        <li>Дороги обласного значення</li>
+                        <li>Залізнична станція</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакти -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Контакти та інформація</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll">
+                    <h3>Контактна інформація</h3>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Адреса</h4>
+                            <p>80074, Львівська обл., м. Великі Мости</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p>+380 98 742 0286 </p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@velykimosti.ua</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-globe"></i>
+                        <div>
+                            <h4>Офіційний сайт</h4>
+                            <p>www.velykimosti-gromada.gov.ua</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-actions">
+                        <a href="#" class="contact-btn"><i class="fas fa-download"></i> Завантажити брошуру</a>
+                        <a href="#" class="contact-btn"><i class="fas fa-map"></i> Маршрути проїзду</a>
+                    </div>
+                </div>
+                
+                <div class="contact-map animate-on-scroll">
+                    <div class="map-container">
+                        <h3><i class="fas fa-map-marked-alt"></i> Розташування на карті</h3>
+                        <div class="map-placeholder">
+                            <div class="map-coordinates">
+                                <p><strong>Координати:</strong> 50°14′ пн. ш. 24°08′ сх. д.</p>
+                                <p><strong>Відстань до Львова:</strong> 58 км</p>
+                                <p><strong>Висота над р.м.:</strong> 195 м</p>
+                                <p><strong>Площа:</strong> 5,6 км²</p>
+                            </div>
+                            <div class="map-image">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Velyki_mosty_prapor.png/200px-Velyki_mosty_prapor.png" alt="Прапор Великих Мостів">
+                                <p>Прапор міста Великі Мости</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Velyki_mosty_prapor.png/50px-Velyki_mosty_prapor.png" alt="Прапор Великих Мостів">
+                    <div>
+                        <h3>Великі Мости</h3>
+                        <p>Місто з багатою історією</p>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Навігація</h4>
+                        <a href="#hero">Головна</a>
+                        <a href="#about">Про місто</a>
+                        <a href="#history">Історія</a>
+                        <a href="#archive">Архів</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Інформація</h4>
+                        <a href="#gallery">Галерея</a>
+                        <a href="#places">Місця</a>
+                        <a href="#infrastructure">Інфраструктура</a>
+                        <a href="#contact">Контакти</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Архівні матеріали</h4>
+                        <a href="#period-1910">1910-ті роки</a>
+                        <a href="#period-1920">1920-1930-ті</a>
+                        <a href="#period-old">XIX століття</a>
+                        <a href="#period-people">Мешканці та побут</a>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p class="copyright">© 2026 Великі Мости. Усі права захищені.</p>
+                    <p class="footer-note">Матеріали зібрано з відкритих джерел та архівів. Фотографії захищені авторським правом.Сайт зроблено учнем 9-А класу Шевченка Євгена.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
